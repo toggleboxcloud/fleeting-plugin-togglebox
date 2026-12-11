@@ -1,0 +1,4 @@
+go.work*
+dist/
+AGENTS.md
+CLAUDE.md
